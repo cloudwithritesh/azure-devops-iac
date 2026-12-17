@@ -1,0 +1,9 @@
+framework:
+  - terraform
+skip-check:
+  - CKV_AZURE_59   # public network access needed so HCP Terraform can reach the account
+  - CKV_AZURE_33   # queue logging, not used in this lab
+  - CKV2_AZURE_1   # customer managed key, out of scope for the lab
+  - CKV2_AZURE_33  # private endpoint, out of scope for the lab
+  - CKV2_AZURE_40  # shared key auth is used by the azurerm provider
+  - CKV2_AZURE_41  # SAS expiration policy, not used in this lab
