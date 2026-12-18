@@ -15,6 +15,6 @@ variable "tags" {
   type        = map(string)
   default = {
     project    = "azure-devops-iac"
-    managed_by = "terraform"
+    managed_by = "terraform-hcp"
   }
 }
